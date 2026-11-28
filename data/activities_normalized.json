@@ -39869,5 +39869,18 @@
     "start_date_local": "2026-11-27T12:34:27Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21154646209",
+    "moving_time": 3720.0,
+    "name": "Morning Rock Climb",
+    "raw_activity_type": "RockClimbing",
+    "raw_type": "RockClimbing",
+    "start_date_local": "2026-11-28T08:21:24Z",
+    "type": "RockClimbing",
+    "year": 2026
   }
 ]
