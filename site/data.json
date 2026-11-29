@@ -27611,6 +27611,15 @@
       "type": "RockClimbing",
       "url": "https://www.strava.com/activities/21154646209",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21167489912",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -54012,6 +54021,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3048.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21167489912"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2275.0
         }
       },
       "Workout": {
@@ -54147,7 +54165,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T22:05:10.912962+00:00",
+  "generated_at": "2026-11-29T22:05:38.892602+00:00",
   "other_bucket": "OtherSports",
   "repo": "ewhitten/git-sweaty",
   "source": "strava",
