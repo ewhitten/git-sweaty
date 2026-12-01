@@ -39895,5 +39895,18 @@
     "start_date_local": "2026-11-29T09:39:08Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 5313.7,
+    "elevation_gain": 47.0,
+    "id": "21176788549",
+    "moving_time": 1795.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-30T08:09:10Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
