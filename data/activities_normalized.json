@@ -39960,5 +39960,18 @@
     "start_date_local": "2026-12-04T07:30:04Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 4735.9,
+    "elevation_gain": 43.0,
+    "id": "21241123269",
+    "moving_time": 1612.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T12:54:00Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
