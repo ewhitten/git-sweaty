@@ -27683,6 +27683,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21263333277",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 13,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21276837535",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53334,6 +53343,15 @@
           "distance": 4735.9,
           "elevation_gain": 43.0,
           "moving_time": 1612.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21276837535"
+          ],
+          "count": 1,
+          "distance": 4684.5,
+          "elevation_gain": 50.0,
+          "moving_time": 1669.0
         }
       },
       "StairStepper": {
@@ -54291,7 +54309,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T04:10:21.268862+00:00",
+  "generated_at": "2026-12-09T01:13:52.714411+00:00",
   "other_bucket": "OtherSports",
   "repo": "ewhitten/git-sweaty",
   "source": "strava",
