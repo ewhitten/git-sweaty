@@ -39999,5 +39999,18 @@
     "start_date_local": "2026-12-08T13:17:08Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 2805.4,
+    "elevation_gain": 34.0,
+    "id": "21288004451",
+    "moving_time": 1973.0,
+    "name": "Lunch Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-09T11:49:07Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
