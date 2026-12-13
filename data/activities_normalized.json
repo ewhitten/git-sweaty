@@ -40025,5 +40025,18 @@
     "start_date_local": "2026-12-10T07:59:30Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 5033.3,
+    "elevation_gain": 33.0,
+    "id": "21324013926",
+    "moving_time": 1582.0,
+    "name": "2026 Reindeer Romp",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-12T15:00:41Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

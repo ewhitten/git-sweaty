@@ -27710,6 +27710,15 @@
       "type": "RockClimbing",
       "url": "https://www.strava.com/activities/21297383978",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 15,
+      "name": "2026 Reindeer Romp",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21324013926",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53379,6 +53388,15 @@
           "distance": 4684.5,
           "elevation_gain": 50.0,
           "moving_time": 1669.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21324013926"
+          ],
+          "count": 1,
+          "distance": 5033.3,
+          "elevation_gain": 33.0,
+          "moving_time": 1582.0
         }
       },
       "StairStepper": {
@@ -54345,7 +54363,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T07:32:53.930518+00:00",
+  "generated_at": "2026-12-13T05:53:53.760564+00:00",
   "other_bucket": "OtherSports",
   "repo": "ewhitten/git-sweaty",
   "source": "strava",
