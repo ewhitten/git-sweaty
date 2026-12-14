@@ -27719,6 +27719,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21324013926",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 9,
+      "name": "Morning Stair-Stepper",
+      "subtype": "StairStepper",
+      "type": "StairStepper",
+      "url": "https://www.strava.com/activities/21332973794",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 10,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21333547301",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53408,6 +53426,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 606.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21332973794"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 600.0
         }
       },
       "StandUpPaddling": {
@@ -54228,6 +54255,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1768.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21333547301"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2749.0
         }
       },
       "Workout": {
@@ -54363,7 +54399,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:53:53.760564+00:00",
+  "generated_at": "2026-12-14T05:31:13.825856+00:00",
   "other_bucket": "OtherSports",
   "repo": "ewhitten/git-sweaty",
   "source": "strava",

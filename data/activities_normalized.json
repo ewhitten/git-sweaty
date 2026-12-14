@@ -40038,5 +40038,31 @@
     "start_date_local": "2026-12-12T15:00:41Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21332973794",
+    "moving_time": 600.0,
+    "name": "Morning Stair-Stepper",
+    "raw_activity_type": "StairStepper",
+    "raw_type": "StairStepper",
+    "start_date_local": "2026-12-13T09:52:10Z",
+    "type": "StairStepper",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21333547301",
+    "moving_time": 2749.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-13T10:05:17Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
