@@ -40064,5 +40064,18 @@
     "start_date_local": "2026-12-13T10:05:17Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21348798966",
+    "moving_time": 1962.0,
+    "name": "Evening Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-14T19:36:30Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

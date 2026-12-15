@@ -27737,6 +27737,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21333547301",
       "year": 2026
+    },
+    {
+      "date": "2026-12-14",
+      "hour": 19,
+      "name": "Evening Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21348798966",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -54264,6 +54273,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2749.0
+        },
+        "2026-12-14": {
+          "activity_ids": [
+            "21348798966"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1962.0
         }
       },
       "Workout": {
@@ -54399,7 +54417,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T05:31:13.825856+00:00",
+  "generated_at": "2026-12-15T11:56:09.335113+00:00",
   "other_bucket": "OtherSports",
   "repo": "ewhitten/git-sweaty",
   "source": "strava",
