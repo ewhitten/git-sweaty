@@ -40077,5 +40077,18 @@
     "start_date_local": "2026-12-14T19:36:30Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 2515.9,
+    "elevation_gain": 52.0,
+    "id": "21368548999",
+    "moving_time": 1779.0,
+    "name": "Lunch Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-16T11:50:14Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

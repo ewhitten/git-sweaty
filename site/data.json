@@ -27746,6 +27746,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21348798966",
       "year": 2026
+    },
+    {
+      "date": "2026-12-16",
+      "hour": 11,
+      "name": "Lunch Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21368548999",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53938,6 +53947,15 @@
           "distance": 2805.4,
           "elevation_gain": 34.0,
           "moving_time": 1973.0
+        },
+        "2026-12-16": {
+          "activity_ids": [
+            "21368548999"
+          ],
+          "count": 1,
+          "distance": 2515.9,
+          "elevation_gain": 52.0,
+          "moving_time": 1779.0
         }
       },
       "WeightTraining": {
@@ -54417,7 +54435,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T07:20:05.092922+00:00",
+  "generated_at": "2026-12-16T22:34:08.739876+00:00",
   "other_bucket": "OtherSports",
   "repo": "ewhitten/git-sweaty",
   "source": "strava",
