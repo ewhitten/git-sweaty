@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:02:46.046419+00:00",
+  "generated_at": "2026-12-20T19:11:32.610027+00:00",
   "years": {
     "2012": {
       "Ride": {
@@ -25685,6 +25685,15 @@
           "distance": 3189.4,
           "elevation_gain": 37.0,
           "moving_time": 1154.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21411698683"
+          ],
+          "count": 1,
+          "distance": 7963.2,
+          "elevation_gain": 74.0,
+          "moving_time": 3024.0
         }
       },
       "StairStepper": {
