@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:11:32.610027+00:00",
+  "generated_at": "2026-12-21T22:27:44.252232+00:00",
   "years": {
     "2012": {
       "Ride": {
@@ -24778,6 +24778,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2736.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21420186254"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1732.0
         }
       },
       "Rowing": {

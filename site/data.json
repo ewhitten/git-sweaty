@@ -27782,6 +27782,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21411698683",
       "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 8,
+      "name": "Morning Rock Climb",
+      "subtype": "RockClimbing",
+      "type": "RockClimbing",
+      "url": "https://www.strava.com/activities/21420186254",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -52562,6 +52571,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2736.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21420186254"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1732.0
         }
       },
       "Rowing": {
@@ -54489,7 +54507,7 @@
       }
     }
   },
-  "generated_at": "2026-12-20T19:11:32.651925+00:00",
+  "generated_at": "2026-12-21T22:27:44.368220+00:00",
   "other_bucket": "OtherSports",
   "repo": "ewhitten/git-sweaty",
   "source": "strava",
