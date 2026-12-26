@@ -27800,6 +27800,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21457730512",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 11,
+      "name": "Lunch Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21475741476",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -53505,6 +53514,15 @@
           "distance": 7963.2,
           "elevation_gain": 74.0,
           "moving_time": 3024.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21475741476"
+          ],
+          "count": 1,
+          "distance": 4400.6,
+          "elevation_gain": 38.0,
+          "moving_time": 1602.0
         }
       },
       "StairStepper": {
@@ -54525,7 +54543,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:28:39.210765+00:00",
+  "generated_at": "2026-12-26T19:20:42.096728+00:00",
   "other_bucket": "OtherSports",
   "repo": "ewhitten/git-sweaty",
   "source": "strava",
