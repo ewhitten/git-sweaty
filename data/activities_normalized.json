@@ -40220,5 +40220,18 @@
     "start_date_local": "2026-12-30T08:35:09Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 5208.3,
+    "elevation_gain": 50.0,
+    "id": "21547391970",
+    "moving_time": 1969.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-01T11:45:01Z",
+    "type": "Run",
+    "year": 2027
   }
 ]
